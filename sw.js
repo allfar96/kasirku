@@ -1,4 +1,4 @@
-const CACHE_NAME = "kasirku-v1";
+const CACHE_NAME = "kasirku-v2";
 const ASSETS = [
   "/kasirku/",
   "/kasirku/index.html",
